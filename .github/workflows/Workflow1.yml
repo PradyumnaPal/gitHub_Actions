@@ -1,10 +1,15 @@
 name: My First Workflow
-on:  workflow_dispatch
+
+on:
+  workflow_dispatch:
+
 jobs:
-  job1forHello: 
+  job1forHello:
     runs-on: ubuntu-20.04
+
     steps:
-      - name: This is Step 1 to print hellow world
+      - name: This is Step 1 to print hello world
         run: echo "Hi Pal"
-      - name:  This is second step to bye
-        run:  echo "bye Pal"
+
+      - name: This is second step to bye
+        run: echo "bye Pal"
