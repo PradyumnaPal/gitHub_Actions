@@ -5,7 +5,7 @@ on:
 
 jobs:
   job1forHello:
-    runs-on: ubuntu-20.04
+    runs-on: windows-latest
 
     steps:
       - name: This is Step 1 to print hello world
