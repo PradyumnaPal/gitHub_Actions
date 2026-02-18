@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-20.04
     steps:
       - name: This is Step 1 to print hellow world
-        run: echo "Hi Pal:
+        run: echo "Hi Pal"
       - name:  This is second step to bye
         run:  echo "bye Pal"
